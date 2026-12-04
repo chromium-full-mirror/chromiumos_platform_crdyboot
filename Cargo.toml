@@ -22,7 +22,7 @@ license = "BSD-3-Clause"
 repository = "https://chromium.googlesource.com/chromiumos/platform/crdyboot"
 
 [workspace.dependencies]
-bindgen = "0.69.4"
+bindgen = "0.72.1"
 buildutil = { path = "buildutil" }
 cmem = { path = "cmem" }
 gpt_disk_io = "0.16.2"
